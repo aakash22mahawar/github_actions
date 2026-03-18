@@ -1,0 +1,4 @@
+13-11-2025 12:25:36 - ERROR - Error processing data: No connection adapters were found for '"https://api.weatherstack.com/current"'
+13-11-2025 12:27:07 - INFO - Weather info has been fetched successfully : 200
+17-03-2026 19:50:11 - INFO - Weather info has been fetched successfully : 200
+18-03-2026 11:35:23 - INFO - Weather info has been fetched successfully : 200
